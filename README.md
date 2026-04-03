@@ -87,3 +87,27 @@ Digitalizar e otimizar o processo de agendamento e gerenciamento de consultas em
 | RNF005 | Usabilidade | Interface amigável e intuitiva |
 
 ## Estrutura do Projeto
+
+MedConnect/
+├── src/
+│ ├── principal/
+│ │ └── MedConnect.java # Tela de Login
+│ ├── telas/
+│ │ ├── Dashboard.java # Painel principal
+│ │ ├── TelaPacientes.java # CRUD Pacientes
+│ │ ├── TelaMedicos.java # CRUD Médicos
+│ │ ├── TelaAgenda.java # Agenda/Consultas
+│ │ └── TelaProntuario.java # Prontuário Eletrônico
+│ ├── modelo/
+│ │ ├── Paciente.java # Entity Paciente
+│ │ ├── Medico.java # Entity Médico
+│ │ ├── Consulta.java # Entity Consulta
+│ │ └── Prontuario.java # Entity Prontuário
+│ └── dao/
+│ ├── ConexaoDB.java # Conexão MySQL
+│ ├── PacienteDAO.java # DAO Pacientes
+│ ├── MedicoDAO.java # DAO Médicos
+│ ├── ConsultaDAO.java # DAO Consultas
+│ └── ProntuarioDAO.java # DAO Prontuários
+├── lib/
+│ └── mysql-connector-java.jar # Driver MySQL
